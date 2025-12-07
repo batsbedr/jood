@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JOOD ART 💜</title>
+    <style>
+        /* General Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #d5e8ff; /* خلفية بيبي بلو */
+            color: #333;
+            direction: rtl;
+            text-align: center;
+        }
+
+        /* Header */
+        header {
+            background-color: #4B0082; /* بنفسجي */
+            padding: 20px;
+        }
+
+        h1 {
+            color: #fff;
+            font-size: 3em;
+        }
+
+        /* Navigation Buttons */
+        nav button {
+            background-color: #7EC8E5; /* أزرق فاتح */
+            color: #fff;
+            border: none;
+            padding: 15px 30px;
+            font-size: 1.2em;
+            cursor: pointer;
+            margin: 10px;
+            border-radius: 10px;
+            transition: transform 0.3s ease, background-color 0.3s ease;
+        }
+
+        nav button:hover {
+            background-color: #5ab0c7; /* أزرق أغمق */
+            transform: scale(1.1); /* تكبير الزر */
+        }
+
+        /* Hide pages initially */
+        .page {
+            display: none;
+        }
+
+        /* Active page */
+        .active {
+            display: block;
+        }
+
+        /* Menu Page */
+        .menu-page, .offers-page, .instructions-page {
+            background-color: #d5e8ff; /* بيبي بلو */
+            padding: 30px;
+        }
+
+        h2 {
+            color: #8A2BE2; /* بنفسجي فاتح */
+            font-size: 2.5em;
+            margin-bottom: 20px;
+        }
+
+        ul {
+            list-style-type: none;
+            font-size: 1.3em;
+        }
+
+        li {
+            margin: 10px 0;
+        }
+
+        /* Instruction Page Links */
+        a {
+            color: #4B0082; /* بنفسجي */
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s ease;
+        }
+
+        a:hover {
+            color: #8A2BE2; /* نفسجي فاتح */
+        }
+
+        /* Animations */
+        @keyframes fadeIn {
+            0% {
+                opacity: 0;
+            }
+            100% {
+                opacity: 1;
+            }
+        }
+
+        .home-page, .menu-page, .offers-page, .instructions-page {
+            animation: fadeIn 1s ease-out;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- الصفحة الرئيسية -->
+    <div class="home-page active">
+        <header>
+            <h1>JOOD ART 💜</h1>
+        </header>
+
+        <nav>
+            <button onclick="showPage('menu')">المنيو</button>
+            <button onclick="showPage('offers')">العروض</button>
+            <button onclick="showPage('instructions')">التعليمات</button>
+        </nav>
+    </div>
+
+    <!-- صفحة المنيو -->
+    <div id="menu" class="menu-page page">
+        <h2>الأسعار ✨</h2>
+        <ul>
+            <li>لوحة صغيرة (1500) 💸</li>
+            <li>لوحة متوسطة (3000) 💰</li>
+            <li>لوحة كبيرة (5000) 💵</li>
+            <li>لوحة كبيرة × (10000) 💸</li>
+            <li>طقم ستيكر 2 حبتين (1000) 📦</li>
+            <li>طقم ستيكر 5 حبات (2500) 🎉</li>
+            <li>طقم لوحات + اسم + لوحتين متناسقة (5000) 🖼</li>
+            <li>طقم ديكور + علبة أقلام بنفس اللون (11000) ✨</li>
+            <li>طقم دراسي: جدول + لوحة واجبات + صبورة (10000) 🎓</li>
+            <li>طقم طفولي: ستيكرات + 6 أوراق تلوين + ألعاب (10000) 🧸</li>
+            <li>طقم مكتبي: لوحات مناسبة + رف + ديكور (35000) 🖇</li>
+            <li>تلوين أي شيء: صغير جدًا (1000 أو 2000) 🎨</li>
+            <li>رسم شخصية معينة (10000) 👩‍🎨</li>
+            <li>رسمك أنت (بدون تلوين) (20000) 🎨</li>
+            <li>رسمك أنت (بالتلوين) (30000) 🌈</li>
+            <li>دورة مكثفة: اليوم ب 2000 📚</li>
+            <li>دورة عادية: اليوم ب 1000 📝</li>
+            <li>دورة صنع DIY: صغير (4000) 🖌</li>
+            <li>مجسم (20000) 🏆</li>
+            <li>رف (20000) 🛠</li>
+            <li>منظم دفتر (10000) 📓</li>
+            <li>لوحة فتح مغلق (3000) 🚪</li>
+        </ul>
+    </div>
+
+    <!-- صفحة العروض -->
+    <div id="offers" class="offers-page page">
+        <h2>العروض ✨</h2>
+        <ul>
+            <li>عرض 1: خصم 25% إذا حسابك فوق 10000 💰</li>
+            <li>عرض 2: اشتري 4 واحصل على 1 مجانًا 🎁</li>
+            <li>عرض 3: العب بزل في 1 د واحصل على خصم 2000 🧩</li>
+        </ul>
+    </div>
+
+    <!-- صفحة التعليمات -->
+    <div id="instructions" class="instructions-page page">
+        <h2>التعليمات</h2>
+        <p>رقم التواصل: <a href="https://wa.me/966564273700" target="_blank">📱 3700 96656427+</a></p>
+        <p>مواعيد فتح المحل: 12:00، 2:00، 8:30، 9:00، 10:00، يغلق الساعة 11:00 🕛</p>
+        <p>يمكنك طلب DIY وستصلك خلال 1 إلى 5 أيام 📦</p>
+        <p>يوجد متجر صغير في زاوية المحل 🛍</p>
+        <p>ممنوع اصطحاب الطعام معك، يسمح فقط بالوجبات الخفيفة 🍿</p>
+    </div>
+
+    <script>
+        function showPage(pageId) {
+            // إخفاء جميع الصفحات
+            var pages = document.querySelectorAll('.page');
+            pages.forEach(function(page) {
+                page.classList.remove('active');
+            });
+
+            // عرض الصفحة المطلوبة
+            var activePage = document.getElementById(pageId);
+            activePage.classList.add('active');
+        }
+    </script>
+
+</body>
+</html>
